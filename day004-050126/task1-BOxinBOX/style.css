@@ -1,0 +1,31 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  font-size:16px;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+.box{
+  border:0.35em solid black;
+  padding:3em;
+  position:relative;
+}
+
+
+p{
+  
+  text-align: right;
+  
+  
+}
